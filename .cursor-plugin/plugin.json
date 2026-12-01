@@ -1,0 +1,36 @@
+{
+  "name": "steadfeed",
+  "displayName": "Steadfeed",
+  "version": "1.0.0",
+  "description": "Audit a website and check whether AI tools can find and understand it. Adds Steadfeed Site Audit and AI Visibility tools, which run on your own Apify account.",
+  "author": {
+    "name": "Steadfeed",
+    "email": "hello@getsteadfeed.com"
+  },
+  "publisher": "Steadfeed",
+  "homepage": "https://getsteadfeed.com",
+  "repository": "https://github.com/steadfeed-dev/steadfeed-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "mcp",
+    "apify",
+    "site-audit",
+    "ai-visibility",
+    "seo",
+    "accessibility",
+    "pagespeed",
+    "schema"
+  ],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "API_TOKEN": {
+        "type": "string",
+        "title": "Apify API token",
+        "description": "Your Apify API token from Console → Settings → API & Integrations. Tools run on your own Apify account and are billed there."
+      }
+    },
+    "required": ["API_TOKEN"]
+  }
+}

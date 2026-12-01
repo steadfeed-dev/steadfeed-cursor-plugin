@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "site-audit": {
+      "type": "http",
+      "url": "https://steadfeed--steadfeed-site-audit-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${API_TOKEN}"
+      }
+    },
+    "ai-visibility": {
+      "type": "http",
+      "url": "https://steadfeed--ai-visibility-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${API_TOKEN}"
+      }
+    }
+  }
+}
